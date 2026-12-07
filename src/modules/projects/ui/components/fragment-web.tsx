@@ -60,7 +60,7 @@ export function FragmentWeb ({data}: Props){
             </div>
             <iframe className="h-full w-full"
                 key={fragmentKey}
-                sandbox="allow-form allow-scripts allow-same-origin"
+                sandbox="allow-form allow-forms allow-scripts allow-same-origin"
                 loading="lazy"
                 src={data.sandboxUrl}
             />
